@@ -1,10 +1,10 @@
+
+
 # readme 
 
 vina分子对接脚本（大批量的分子对接）
  * 安装环境：
    ``
-   pip install shutil  
-
 pip install  tqdm
 ``
 
